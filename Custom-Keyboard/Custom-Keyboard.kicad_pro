@@ -76,7 +76,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|385750000|140030000|606eb108-cfa4-4053-a63a-c170bbe50f72|9849bc51-8aef-4c58-a4ba-03235d05c01c",
+          ""
+        ],
+        [
+          "silk_edge_clearance|385750000|148250000|606eb108-cfa4-4053-a63a-c170bbe50f72|66ff0644-6308-4b3c-8d41-373c1949e11c",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
