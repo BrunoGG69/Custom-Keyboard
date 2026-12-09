@@ -11,3 +11,11 @@ _autosave-*
 # Python
 __pycache__/
 *.pyc
+
+# Python / IDE
+.venv/
+venv/
+.idea/
+cache/
+
+*.osm.xz
