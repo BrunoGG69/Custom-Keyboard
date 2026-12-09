@@ -1,12 +1,15 @@
 # Custom Keyboard
 
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/BrunoGG69/Custom-Keyboard/tree/main/pcb)
+
+![Hero shot](assets/images/collage/hero.png)
+
 I am building a custom keyboard. For this project, I had a few requirements:
 - No numpad
 - Function key needs to be present
 - Has to have a rotary encoder to control volume
 - Mechanical Switches
 
-![Hero shot](assets/images/collage/hero.png)
 
 ## Why I made this
 I wanted to build this keyboard because I wanted a mechanical keyboard which was simple and has everything that
@@ -32,7 +35,6 @@ I needed from it, like a rotary encoder for volume controls and a full function 
 [//]: # (- CAD source: `cad/<name>.f3d`)
 
 ## PCB
-[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/BrunoGG69/Custom-Keyboard/tree/main/pcb)
 
 <table>
   <tr><th>Schematic</th><th>PCB (front)</th><th>PCB (back)</th></tr>
