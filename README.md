@@ -32,6 +32,8 @@ I needed from it, like a rotary encoder for volume controls and a full function 
 [//]: # (- CAD source: `cad/<name>.f3d`)
 
 ## PCB
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/BrunoGG69/Custom-Keyboard/tree/main/pcb)
+
 <table>
   <tr><th>Schematic</th><th>PCB (front)</th><th>PCB (back)</th></tr>
   <tr>
